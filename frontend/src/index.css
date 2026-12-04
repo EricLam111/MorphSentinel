@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: "IBM Plex Sans", "Noto Sans SC", "Microsoft YaHei UI", system-ui, -apple-system, sans-serif;
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    background-color: #12161B;
+    color: #E6EDF5;
+  }
+}
+
+.num {
+  font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.panel {
+  background-color: #1B2129;
+  border: 1px solid #2A3340;
+  border-radius: 6px;
+}
+
+.input-ctl {
+  background-color: #12161B;
+  border: 1px solid #2E3846;
+  border-radius: 5px;
+  padding: 6px 10px;
+  color: #E6EDF5;
+  font-size: 13px;
+}
+
+.input-ctl:focus {
+  outline: 1px solid #0EA5E9;
+  border-color: #0EA5E9;
+}

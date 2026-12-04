@@ -1,0 +1,77 @@
+preprint:
+  materials:
+    # E_MPa: Young's modulus; shrink_strain: equivalent cooling shrink strain;
+    # allowable_peel_mpa: tensile bed-interface stress at which peel index == 1 (tuned, see README)
+    PLA:  {E_MPa: 3500, nu: 0.35, shrink_strain: 0.003, allowable_peel_mpa: 16.0}
+    PETG: {E_MPa: 2100, nu: 0.35, shrink_strain: 0.004, allowable_peel_mpa: 14.5}
+    ABS:  {E_MPa: 2200, nu: 0.35, shrink_strain: 0.007, allowable_peel_mpa: 16.0}
+    ASA:  {E_MPa: 2300, nu: 0.35, shrink_strain: 0.006, allowable_peel_mpa: 16.0}
+  allowable_deflection_mm: 0.2
+  nozzle_force_n: 3.0
+  support_modulus_factor: 0.1
+  voxel_budget: [1500, 3500]
+  risk_threshold: 1.0
+  watch_threshold: 0.7
+  conformal: {alpha: 0.02, epsilon: 0.05, ood_percentile: 84.0, min_q: 1.5}
+  bed_size_mm: [256, 256]
+  camera: {hfov_deg: 70.0, image_size: [1280, 720], position_mm: [0.0, -250.0, 40.0]}
+  rotation_step_deg: 15
+  ckpt_dir: checkpoints
+
+classes:
+  warping: precursor
+  part_shift: precursor
+  spaghetti: failure
+  detachment: failure
+  stringing: quality_defect
+
+sampling_fps: 2
+
+risk:
+  ema_alpha: 0.4
+  persistence_k: 4
+  persistence_n: 6
+  suspicion_threshold: 0.5
+  level_thresholds: {watch: 0.3, warning: 0.5, danger: 0.7}
+  trend_window_s: 20
+  trend_bonus_max: 0.5
+  alert_cooldown_s: 60
+
+prior:
+  threshold_drop: 0.12
+  min_threshold: 0.38
+  relaxed_k: 3
+  relaxed_k_min_strength: 0.5
+  score_gain: 0.4
+
+telemetry_modifier:
+  enclosure_free_materials: [ABS, ASA]
+  chamber_temp_min: 35
+  chamber_factor: 1.3
+  bed_drop_margin: 5
+  bed_factor: 1.5
+  early_layers: 5
+  early_layer_factor: 1.2
+  clamp: [0.5, 2.0]
+
+intervention:
+  level: shadow            # shadow | confirm | auto_pause
+  auto_pause_gate: {max_faph: 0.1}
+  gate_report_dir: reports
+
+evidence:
+  ring_buffer_s: 60
+  offsets_s: [-30, -15, 0, 5]
+
+vlm:
+  provider: none           # none | openai | qwen
+  openai_model: gpt-4o-mini
+  qwen_model: qwen-vl-max
+  qwen_base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+
+paths:
+  sessions: data/sessions
+  splits: data/splits.json
+  reports: reports
+  rulebook: config/rulebook.yaml
+  profiles: data/profiles

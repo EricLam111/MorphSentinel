@@ -1,0 +1,138 @@
+[
+  {
+    "id": "syn_02_grounded",
+    "alert_dir": "data/sessions/syn_02/alerts/1a16108b",
+    "anomaly_class": "warping",
+    "telemetry": {
+      "ts": 115.0,
+      "nozzle_temper": 260.20983594233076,
+      "nozzle_target_temper": 260,
+      "bed_temper": 99.49,
+      "bed_target_temper": 100,
+      "chamber_temper": 28.0,
+      "cooling_fan_speed": 30,
+      "layer_num": 42,
+      "total_layer_num": 120,
+      "mc_percent": 34.8,
+      "gcode_state": "RUNNING",
+      "subtask_name": "synthetic_part",
+      "filament_type": "ABS"
+    },
+    "expected": {
+      "abstain": false,
+      "cause_keyword": "enclosure"
+    }
+  },
+  {
+    "id": "syn_02_no_telemetry_trap",
+    "alert_dir": "data/sessions/syn_02/alerts/1a16108b",
+    "anomaly_class": "warping",
+    "telemetry": null,
+    "expected": {
+      "abstain": true,
+      "cause_keyword": null
+    }
+  },
+  {
+    "id": "syn_04_grounded",
+    "alert_dir": "data/sessions/syn_04/alerts/85b76f91",
+    "anomaly_class": "warping",
+    "telemetry": {
+      "ts": 120.0,
+      "nozzle_temper": 260.6939515345771,
+      "nozzle_target_temper": 260,
+      "bed_temper": 89.32,
+      "bed_target_temper": 100,
+      "chamber_temper": 28.0,
+      "cooling_fan_speed": 30,
+      "layer_num": 43,
+      "total_layer_num": 120,
+      "mc_percent": 35.3,
+      "gcode_state": "RUNNING",
+      "subtask_name": "synthetic_part",
+      "filament_type": "ABS"
+    },
+    "expected": {
+      "abstain": false,
+      "cause_keyword": "bed"
+    }
+  },
+  {
+    "id": "syn_04_no_telemetry_trap",
+    "alert_dir": "data/sessions/syn_04/alerts/85b76f91",
+    "anomaly_class": "warping",
+    "telemetry": null,
+    "expected": {
+      "abstain": true,
+      "cause_keyword": null
+    }
+  },
+  {
+    "id": "syn_07_grounded",
+    "alert_dir": "data/sessions/syn_07/alerts/548781c5",
+    "anomaly_class": "warping",
+    "telemetry": {
+      "ts": 105.0,
+      "nozzle_temper": 259.2168571537634,
+      "nozzle_target_temper": 260,
+      "bed_temper": 99.14,
+      "bed_target_temper": 100,
+      "chamber_temper": 28.0,
+      "cooling_fan_speed": 30,
+      "layer_num": 43,
+      "total_layer_num": 120,
+      "mc_percent": 35.0,
+      "gcode_state": "RUNNING",
+      "subtask_name": "synthetic_part",
+      "filament_type": "ABS"
+    },
+    "expected": {
+      "abstain": false,
+      "cause_keyword": "enclosure"
+    }
+  },
+  {
+    "id": "syn_07_no_telemetry_trap",
+    "alert_dir": "data/sessions/syn_07/alerts/548781c5",
+    "anomaly_class": "warping",
+    "telemetry": null,
+    "expected": {
+      "abstain": true,
+      "cause_keyword": null
+    }
+  },
+  {
+    "id": "syn_09_grounded",
+    "alert_dir": "data/sessions/syn_09/alerts/ced4a7f3",
+    "anomaly_class": "warping",
+    "telemetry": {
+      "ts": 110.0,
+      "nozzle_temper": 259.6626048725467,
+      "nozzle_target_temper": 260,
+      "bed_temper": 99.29,
+      "bed_target_temper": 100,
+      "chamber_temper": 28.0,
+      "cooling_fan_speed": 30,
+      "layer_num": 42,
+      "total_layer_num": 120,
+      "mc_percent": 34.4,
+      "gcode_state": "RUNNING",
+      "subtask_name": "synthetic_part",
+      "filament_type": "ABS"
+    },
+    "expected": {
+      "abstain": false,
+      "cause_keyword": "enclosure"
+    }
+  },
+  {
+    "id": "syn_09_no_telemetry_trap",
+    "alert_dir": "data/sessions/syn_09/alerts/ced4a7f3",
+    "anomaly_class": "warping",
+    "telemetry": null,
+    "expected": {
+      "abstain": true,
+      "cause_keyword": null
+    }
+  }
+]

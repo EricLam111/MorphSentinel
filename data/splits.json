@@ -1,0 +1,24 @@
+{
+  "train": [
+    "pair_01",
+    "pair_06",
+    "pair_09",
+    "pair_13"
+  ],
+  "val": [
+    "pair_02",
+    "pair_10"
+  ],
+  "test": [
+    "pair_03",
+    "pair_04",
+    "pair_05",
+    "pair_07",
+    "pair_08",
+    "pair_11",
+    "pair_12",
+    "pair_14",
+    "pair_15"
+  ],
+  "test_hash": "5bb17f7ba1d941b1"
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "morphsentinel"
+version = "0.1.0"
+description = "Pre-print physics risk prior + live precursor monitoring for 3D printing"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy",
+  "scipy",
+  "scikit-fem>=9",
+  "trimesh",
+  "opencv-python-headless",
+  "pyyaml",
+  "pydantic>=2",
+  "fastapi",
+  "uvicorn[standard]",
+  "python-multipart",
+  "paho-mqtt>=2",
+  "openai>=1",
+  "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx"]
+ml = ["torch>=2.4"]
+train = ["ultralytics", "onnx", "onnxruntime"]
+
+[project.scripts]
+morphsentinel = "monitor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["preprint*", "monitor*", "server*", "demo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

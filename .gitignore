@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+frontend/dist/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+config/user.yaml
+.env
+data/preprint/
+data/sessions/
+data/profiles/
+data/calibration.json
+*.npz

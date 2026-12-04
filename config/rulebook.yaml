@@ -1,0 +1,37 @@
+# Troubleshooting knowledge used by diagnosis. Each cause lists the telemetry fields it depends on.
+warping:
+  - cause: Bed temperature too low for the material
+    requires: [bed_temper, bed_target_temper]
+    check: Raise bed temperature (PLA 55-60, PETG 70-80, ABS 90-100) and verify the bed reaches target.
+  - cause: Open enclosure with a draft-sensitive material
+    requires: [chamber_temper, filament_type]
+    applies_to: [ABS, ASA, PETG]
+    check: Close the enclosure, avoid drafts, preheat the chamber.
+  - cause: Dirty or worn build plate
+    requires: []
+    check: Clean the plate with isopropyl alcohol or dish soap; apply glue stick if needed.
+  - cause: Cooling fan too strong on early layers
+    requires: [cooling_fan_speed]
+    check: Reduce part cooling for the first layers.
+detachment:
+  - cause: First layer did not adhere
+    requires: [bed_temper, layer_num]
+    check: Re-level, clean the plate, slow down the first layer.
+  - cause: Part knocked by the nozzle after corner lift
+    requires: []
+    check: Add a brim, reduce warping causes, enable z-hop.
+spaghetti:
+  - cause: Part detached and printing continued in mid-air
+    requires: [layer_num]
+    check: Inspect adhesion; compare against any earlier Alert on this session.
+part_shift:
+  - cause: Loose belt or toolhead collision
+    requires: []
+    check: Check belts, nozzle for blobs, and the build plate seating.
+stringing:
+  - cause: Wet filament
+    requires: [filament_type]
+    check: Dry the filament.
+  - cause: Nozzle temperature too high or retraction too short
+    requires: [nozzle_temper, nozzle_target_temper]
+    check: Lower nozzle temperature by 5-10 C or increase retraction.
