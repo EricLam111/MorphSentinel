@@ -1,5 +1,22 @@
 # MorphSentinel — 印前物理风险先验 × 印中多帧前兆监控系统
 
+## Only for Human（项目初衷与停止原因）
+
+> **Status: Archived / Stopped**
+
+- **Purpose（项目目的）:**  
+  Pure camera-based 3D print monitoring is reactive—it only notices failures after they start. MorphSentinel was built to combine **pre-print 3D thermo-mechanical physics (`MorphCheck`)** with **live multi-frame precursor monitoring (`PrintSentinel`)**: predict *where* (`Hotspot`) and *when* (`layer_num`) a model is most likely to warp, shift, or fail before printing starts, guide camera placement to avoid blind spots, and feed that risk prior into the live monitor to catch precursors earlier.
+
+- **What Stopped This Project（为什么停止当前项目）:**  
+  Although the technical pipeline works as designed (`0 / 35` OOD Unsafe False Negatives with the RTX 3060 5-GNN conformal gate, `12.9×` speedup, and `117.6 s` synthetic lead time), hands-on testing on the workstation exposed a fundamental product flaw:
+  1. **Duplicates Bambu Lab's existing ecosystem:** Bambu Studio already warns about overhangs/brims before slicing, and Bambu Handy / X1 AI already provides camera alerts and pause.
+  2. **Reactive pausing does not save the print:** Once a corner visibly warps on camera, pausing the machine cannot un-warp it—and stopping a print remotely when you cannot see the physical result is disruptive rather than useful.
+  3. **The novel core needs a different product:** The only genuinely original part here is the fast, uncertainty-guaranteed 3D print-mechanics surrogate, which is wasted on passive heatmaps and camera alarms. Solving the real problem requires proactive prevention (auto-modifying G-code speed/acceleration per layer, localized corner mouse-ears, stress-minimizing orientation) rather than a monitoring dashboard.
+
+*(For full evaluation details and pivot analysis, see [Product_Evaluation_and_Pivot_Report.pdf](reports/Product_Evaluation_and_Pivot_Report.pdf) / [中文版](reports/Product_Evaluation_and_Pivot_Report_CN.pdf).)*
+
+---
+
 **Pre-Print Voxel Mechanics + Conformal Uncertainty Gate + Live Spatiotemporal Precursor Sentinel**  
 *在打印开始前定位最易翘边、倾覆与悬垂炒面的三维失效点并消除相机盲区；在打印中用单向时空先验拉长预警提前量（Lead Time）且保持零误报。*
 
