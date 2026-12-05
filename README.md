@@ -77,5 +77,5 @@ backend\.venv\Scripts\python -m monitor.cli serve
 - [x] **M3 印中监控与单向时空先验**：`p=0` 逐帧等价基线保证、高危层+ROI 单向增敏、热点锚定有据诊断、仅暂停干预。
 - [x] **M4 配对合成会话与消融实验**：15 组透视对齐配对会话（9 组冻结留出测试集），`full` 模式将中位 **Lead Time** 从 `77.0 s` 提升至 `117.6 s`（`subtle_hotspot_warp` 从 `74.4 s` 提升至 `122.4 s`），**FAPH** 保持 `0.00`。
 - [x] **M5 统一后端与三阶段前端工作台**：FastAPI REST + WebSocket + React / Three.js / Recharts 单页三阶段界面。
-- [ ] **Linux RTX 3060 完整权重训练**（按 [UBUNTU_GPU_TODO.md](UBUNTU_GPU_TODO.md) 执行后回传）。
+- [x] **Linux RTX 3060 完整权重训练**（已完成 `full` 1,150 样本 200-epoch 5-GNN CUDA 训练与共形校准：`id_test` / `ood` 均实现 `0` 漏报 Unsafe FN，非升级样本 CUDA 推理加速 `12.9x`，详见 `reports/preprint_benchmark.md` 与 `reports/MorphSentinel_Report.pdf`）。
 - [ ] **真机硬件与真实数据集验收**（需真实拓竹 LAN MQTT + USB 侧置相机录制 ≥60 训练 + ≥15 留出会话）。

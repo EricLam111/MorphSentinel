@@ -1,0 +1,115 @@
+{
+  "synthetic": true,
+  "note": "procedural Print Models with in-repo FEA labels; not real prints",
+  "data_dir": "data/preprint/full",
+  "risk_threshold": 1.0,
+  "alpha": 0.02,
+  "id_test": {
+    "n": 150,
+    "n_unsafe": 29,
+    "escalation_rate": 0.5666666666666667,
+    "uncalibrated_unsafe_false_negatives": 2,
+    "morphcheck_unsafe_false_negatives": 0,
+    "peel_mae": 0.051425539279040394,
+    "peel_r2": 0.9692619386254168,
+    "cant_mae": 0.13042719950965884,
+    "cant_r2": 0.9057813976381467,
+    "by_family": {
+      "plate": {
+        "n": 32,
+        "escalated": 18,
+        "unsafe": 4
+      },
+      "tower": {
+        "n": 29,
+        "escalated": 15,
+        "unsafe": 0
+      },
+      "l_bracket": {
+        "n": 37,
+        "escalated": 24,
+        "unsafe": 13
+      },
+      "arch_bridge": {
+        "n": 28,
+        "escalated": 14,
+        "unsafe": 10
+      },
+      "thin_box": {
+        "n": 24,
+        "escalated": 14,
+        "unsafe": 2
+      }
+    }
+  },
+  "ood": {
+    "n": 150,
+    "n_unsafe": 35,
+    "escalation_rate": 0.8866666666666667,
+    "uncalibrated_unsafe_false_negatives": 13,
+    "morphcheck_unsafe_false_negatives": 0,
+    "peel_mae": 0.9474757809067268,
+    "peel_r2": -53.94196456970229,
+    "cant_mae": 0.7332894298769246,
+    "cant_r2": -0.48356785928798995,
+    "by_family": {
+      "capsule": {
+        "n": 26,
+        "escalated": 20,
+        "unsafe": 0
+      },
+      "t_shape": {
+        "n": 19,
+        "escalated": 19,
+        "unsafe": 1
+      },
+      "staircase": {
+        "n": 23,
+        "escalated": 14,
+        "unsafe": 8
+      },
+      "ring": {
+        "n": 21,
+        "escalated": 20,
+        "unsafe": 0
+      },
+      "torus": {
+        "n": 14,
+        "escalated": 13,
+        "unsafe": 5
+      },
+      "ood_tower": {
+        "n": 14,
+        "escalated": 14,
+        "unsafe": 13
+      },
+      "mushroom": {
+        "n": 16,
+        "escalated": 16,
+        "unsafe": 2
+      },
+      "ood_thin_box": {
+        "n": 17,
+        "escalated": 17,
+        "unsafe": 6
+      }
+    }
+  },
+  "latency": {
+    "gnn_ms": 29.51399700032198,
+    "fea_ms": 379.8840190011106,
+    "speedup": 12.87131725997554,
+    "device": "cuda",
+    "n": 15
+  },
+  "conformal": {
+    "alpha": 0.02,
+    "epsilon": 0.05,
+    "q_peel": 1.5,
+    "q_cant": 1.5,
+    "ood_width_peel": 0.2807008152455091,
+    "ood_width_cant": 0.8107293310761452,
+    "risk_threshold": 1.0,
+    "n_cal": 200
+  }
+}

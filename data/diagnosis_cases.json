@@ -1,7 +1,7 @@
 [
   {
     "id": "syn_02_grounded",
-    "alert_dir": "data/sessions/syn_02/alerts/1a16108b",
+    "alert_dir": "data/sessions/syn_02/alerts/a02d17ba",
     "anomaly_class": "warping",
     "telemetry": {
       "ts": 115.0,
@@ -25,7 +25,7 @@
   },
   {
     "id": "syn_02_no_telemetry_trap",
-    "alert_dir": "data/sessions/syn_02/alerts/1a16108b",
+    "alert_dir": "data/sessions/syn_02/alerts/a02d17ba",
     "anomaly_class": "warping",
     "telemetry": null,
     "expected": {
@@ -35,7 +35,7 @@
   },
   {
     "id": "syn_04_grounded",
-    "alert_dir": "data/sessions/syn_04/alerts/85b76f91",
+    "alert_dir": "data/sessions/syn_04/alerts/f7b09486",
     "anomaly_class": "warping",
     "telemetry": {
       "ts": 120.0,
@@ -59,7 +59,7 @@
   },
   {
     "id": "syn_04_no_telemetry_trap",
-    "alert_dir": "data/sessions/syn_04/alerts/85b76f91",
+    "alert_dir": "data/sessions/syn_04/alerts/f7b09486",
     "anomaly_class": "warping",
     "telemetry": null,
     "expected": {
@@ -69,7 +69,7 @@
   },
   {
     "id": "syn_07_grounded",
-    "alert_dir": "data/sessions/syn_07/alerts/548781c5",
+    "alert_dir": "data/sessions/syn_07/alerts/9a2c127d",
     "anomaly_class": "warping",
     "telemetry": {
       "ts": 105.0,
@@ -93,7 +93,7 @@
   },
   {
     "id": "syn_07_no_telemetry_trap",
-    "alert_dir": "data/sessions/syn_07/alerts/548781c5",
+    "alert_dir": "data/sessions/syn_07/alerts/9a2c127d",
     "anomaly_class": "warping",
     "telemetry": null,
     "expected": {
@@ -103,7 +103,7 @@
   },
   {
     "id": "syn_09_grounded",
-    "alert_dir": "data/sessions/syn_09/alerts/ced4a7f3",
+    "alert_dir": "data/sessions/syn_09/alerts/0d5d0340",
     "anomaly_class": "warping",
     "telemetry": {
       "ts": 110.0,
@@ -127,7 +127,7 @@
   },
   {
     "id": "syn_09_no_telemetry_trap",
-    "alert_dir": "data/sessions/syn_09/alerts/ced4a7f3",
+    "alert_dir": "data/sessions/syn_09/alerts/0d5d0340",
     "anomaly_class": "warping",
     "telemetry": null,
     "expected": {

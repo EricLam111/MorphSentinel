@@ -1,0 +1,10 @@
+{
+  "alpha": 0.02,
+  "epsilon": 0.05,
+  "q_peel": 1.5,
+  "q_cant": 1.5,
+  "ood_width_peel": 0.2807008152455091,
+  "ood_width_cant": 0.8107293310761452,
+  "risk_threshold": 1.0,
+  "n_cal": 200
+}

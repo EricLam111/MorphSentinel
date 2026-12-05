@@ -1,0 +1,22 @@
+{
+  "member_0": {
+    "final_loss": 0.01047025356728297,
+    "seconds": 1313.6
+  },
+  "member_1": {
+    "final_loss": 0.03979133040572588,
+    "seconds": 1297.5
+  },
+  "member_2": {
+    "final_loss": 0.02136774045916704,
+    "seconds": 1293.8
+  },
+  "member_3": {
+    "final_loss": 0.005834419842666159,
+    "seconds": 1367.9
+  },
+  "member_4": {
+    "final_loss": 0.0031654708882650506,
+    "seconds": 1305.7
+  }
+}
